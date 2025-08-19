@@ -1,0 +1,23 @@
+[
+  {
+    "title": "Ounce Deals \u2014 Buy More With Less",
+    "desc": "Top-shelf ounces at everyday prices. Limited drops weekly.",
+    "cta": "Shop Ounces",
+    "image": "assets/banner-oz.jpg",
+    "href": "https://your-dutchie-menu-url"
+  },
+  {
+    "title": "Los Angeles Delivery \u2014 Fast & Licensed",
+    "desc": "Downtown, Hollywood, Culver City, West LA & more.",
+    "cta": "Browse Menu",
+    "image": "assets/banner-la.jpg",
+    "href": "https://your-dutchie-menu-url"
+  },
+  {
+    "title": "Orange County Edge",
+    "desc": "Seal Beach, Los Alamitos, Huntington Beach \u2014 we've got you.",
+    "cta": "Order Now",
+    "image": "assets/banner-oc.jpg",
+    "href": "https://your-dutchie-menu-url"
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "title": "First\u2011Time Customer \u2014 20% Off",
+    "desc": "Welcome to DAZE. Discount auto\u2011applied at checkout.",
+    "price": "Save 20%",
+    "fineprint": "One per customer. 21+ / 18+ w/ med.",
+    "href": "https://your-dutchie-menu-url"
+  },
+  {
+    "title": "Ounce Feature \u2014 Daily Drop",
+    "desc": "Affordable ounce, updated daily. Call or text to confirm stock.",
+    "price": "From $XX / oz",
+    "fineprint": "While supplies last.",
+    "href": "https://your-dutchie-oz-product-url"
+  },
+  {
+    "title": "Happy Hours \u2014 10% Off (4\u20136 PM)",
+    "desc": "Weekday quick re\u2011ups across LA, Long Beach & OC.",
+    "price": "",
+    "fineprint": "Excludes stacked promos.",
+    "href": "https://your-dutchie-menu-url"
+  }
+]
